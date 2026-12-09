@@ -3,7 +3,7 @@
 <img width="100%" src="./github-header-banner.png" alt="Hey! I am Aniruddha Chakraborty, Data Analyst and Data Scientist" />
 
 <a href="https://github.com/A-Chakraborty-3">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=ECB05E&center=true&vCenter=true&width=640&lines=Computer+Science+student+%40+SMIT;Machine+Learning+%C2%B7+NLP+%C2%B7+Data+Analytics;Building+a+Roman+%E2%86%92+Devanagari+transliterator;Turning+SQL+into+Power+BI+%26+Tableau+insights" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=ECB05E&center=true&vCenter=true&width=640&lines=Software+Engineer+%40+InQuest+Global;B.Tech+CSE+graduate+%C2%B7+SMIT;Machine+Learning+%C2%B7+NLP+%C2%B7+Data+Analytics;Building+a+Roman+%E2%86%92+Devanagari+transliterator;Turning+SQL+into+Power+BI+%26+Tableau+insights" alt="Typing intro" />
 </a>
 
 <p>
@@ -16,14 +16,46 @@
 
 ## 👋 About me
 
-I'm a **Computer Science student at Sikkim Manipal Institute of Technology**, focused on bridging the gap between theoretical algorithms and practical data intelligence.
+I'm a **Software Engineer at InQuest Global** in Gurugram and a **B.Tech Computer Science & Engineering graduate of Sikkim Manipal Institute of Technology** (2022 to 2026). I work at the intersection of data analytics, machine learning and software, and I like turning messy data into clear, useful decisions.
 
-My work centres on building interpretable **machine learning pipelines** and exploring **Natural Language Processing (NLP)** for Indic languages. I enjoy the mathematical intuition behind models and the engineering challenge of deploying them well.
-
-- 🔭 **Currently building:** a Roman-to-Devanagari back-transliteration system for noisy "Hinglish" text
+- 💼 **Now:** Software Engineer at InQuest Global
+- 🔭 **Side project:** a Roman-to-Devanagari back-transliteration system for noisy "Hinglish" text
 - 🧠 **Studying:** Transformer architectures and CNNs, with a focus on optimisation for low-resource settings
 - 📊 **Also into:** Power BI and Tableau dashboards that turn SQL queries into business decisions
-- 🤝 **Open to:** conversations about data science, ML and analytics roles. [Reach out on LinkedIn](https://www.linkedin.com/in/aniruddha-chakraborty-ds)
+- 🌐 **More about me:** [portfolio](https://aniruddha-portfolio.my.canva.site/) · [LinkedIn](https://www.linkedin.com/in/aniruddha-chakraborty-ds)
+
+## 💼 Experience
+
+| Role | Organisation | Dates |
+| :--- | :--- | :--- |
+| **Software Engineer** | InQuest Global · Gurugram | Aug 2026 to present |
+| **Technology & Cybersecurity Intern** | InQuest Global · Gurugram | From Mar 2026 |
+| **Data Analyst** | Unified Mentor Pvt. Ltd. | Jun 2025 to Jul 2025 |
+| **Event Coordinator** | Institution's Innovation Council, SMIT | Dec 2023 to Jun 2025 |
+
+<details>
+<summary><b>What I did in these roles</b></summary>
+<br/>
+
+- **InQuest Global (Technology & Cybersecurity Intern):** hands-on exposure to cybersecurity practices and technology solutions; contributed to security analysis, research and technical problem-solving while following industry standards and confidentiality protocols.
+- **Unified Mentor (Data Analyst):** analysed real-world industry datasets with Python, SQL and Excel, and built Power BI and Tableau visualisations to support decision-making.
+
+</details>
+
+## 🎓 Education
+
+- **B.Tech, Computer Science and Engineering**, Sikkim Manipal Institute of Technology (Jun 2022 to Aug 2026)
+- **High School**, Mathematics and Computer Science, Army Public School
+
+## 📜 Certifications
+
+- Data Science (NSDC)
+- Mastering Advanced SQL Queries
+- Programming with Python
+- Scikit-Learn to Solve Regression Machine Learning Problems
+- Tata Data Visualisation: Empowering Business with Effective Insights
+- AWS Data Analytics
+- Generative AI for Analytics
 
 ## 🔬 Focus areas
 
@@ -38,14 +70,16 @@ My work centres on building interpretable **machine learning pipelines** and exp
 
 <div align="center">
 
-**Languages**<br/>
+**Languages & Analysis**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white" alt="Excel" />
 
 **Data Science & ML**<br/>
 <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/Web_Scraping-2E3440?style=for-the-badge&logoColor=white" alt="Web scraping" />
 
 **Visualisation & BI**<br/>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
