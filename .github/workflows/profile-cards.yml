@@ -1,0 +1,104 @@
+name: Update profile cards
+
+# Builds the stats cards, project cards and contribution snake used in README.md
+# and publishes them to the `output` branch, so main stays free of bot commits.
+on:
+  schedule:
+    - cron: "0 3 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CARD_THEME: bg_color=0D1B2A&title_color=ECB05E&icon_color=4FD1A5&text_color=E6EDF3&border_color=ECB05E&border_radius=10
+    steps:
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&${{ env.CARD_THEME }}
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&${{ env.CARD_THEME }}
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin transliteration
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Roman-to-Devanagari-Back-Transliteration-System&description_lines_count=3&${{ env.CARD_THEME }}
+          path: dist/pin-transliteration.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin brain tumour segmentation
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=-Brain-Tumor-Segmentation-using-3D-AGSE-U-Net&description_lines_count=3&${{ env.CARD_THEME }}
+          path: dist/pin-brain-tumor.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin emotion detection
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Emotion-Detection&description_lines_count=3&${{ env.CARD_THEME }}
+          path: dist/pin-emotion.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin market entry analysis
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Market-Entry-Analysis&description_lines_count=3&${{ env.CARD_THEME }}
+          path: dist/pin-market-entry.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin customer segmentation
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Customer-Segmentation-using-KMeans-Clustering&description_lines_count=3&${{ env.CARD_THEME }}
+          path: dist/pin-segmentation.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pin HR attrition report
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=HR-Attrition-Analysis-Report&description_lines_count=3&${{ env.CARD_THEME }}
+          path: dist/pin-hr-attrition.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish to output branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Update profile cards"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" output
