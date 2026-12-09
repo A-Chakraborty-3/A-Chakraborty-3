@@ -3,7 +3,7 @@
 <img width="100%" src="./github-header-banner.png" alt="Hey! I am Aniruddha Chakraborty, Data Analyst and Data Scientist" />
 
 <a href="https://github.com/A-Chakraborty-3">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=ECB05E&center=true&vCenter=true&width=640&lines=Computer+Science+student+%40+SMIT;Machine+Learning+%C2%B7+NLP+%C2%B7+Data+Analytics;Building+a+Roman+%E2%86%92+Devanagari+transliterator;Turning+SQL+into+Power+BI+%26+Tableau+insights" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=ECB05E&center=true&vCenter=true&width=640&lines=Working+%40+Inquest+Global;Computer+Science+graduate+%C2%B7+SMIT;Machine+Learning+%C2%B7+NLP+%C2%B7+Data+Analytics;Building+a+Roman+%E2%86%92+Devanagari+transliterator;Turning+SQL+into+Power+BI+%26+Tableau+insights" alt="Typing intro" />
 </a>
 
 <p>
@@ -16,11 +16,13 @@
 
 ## 👋 About me
 
-I'm a **Computer Science student at Sikkim Manipal Institute of Technology**, focused on bridging the gap between theoretical algorithms and practical data intelligence.
+I'm a **Computer Science graduate of Sikkim Manipal Institute of Technology**, focused on bridging the gap between theoretical algorithms and practical data intelligence.
 
 My work centres on building interpretable **machine learning pipelines** and exploring **Natural Language Processing (NLP)** for Indic languages. I enjoy the mathematical intuition behind models and the engineering challenge of deploying them well.
 
-- 🔭 **Currently building:** a Roman-to-Devanagari back-transliteration system for noisy "Hinglish" text
+- 💼 **Currently working at:** Inquest Global
+- 🎓 **Education:** Computer Science, Sikkim Manipal Institute of Technology (graduated)
+- 🔭 **Building:** a Roman-to-Devanagari back-transliteration system for noisy "Hinglish" text
 - 🧠 **Studying:** Transformer architectures and CNNs, with a focus on optimisation for low-resource settings
 - 📊 **Also into:** Power BI and Tableau dashboards that turn SQL queries into business decisions
 - 🤝 **Open to:** conversations about data science, ML and analytics roles. [Reach out on LinkedIn](https://www.linkedin.com/in/aniruddha-chakraborty-ds)
