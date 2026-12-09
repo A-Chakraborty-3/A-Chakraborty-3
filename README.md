@@ -30,7 +30,7 @@ I'm a **Software Engineer at InQuest Global** in Gurugram and a **B.Tech Compute
 | :--- | :--- | :--- |
 | **Software Engineer** | InQuest Global · Gurugram | Aug 2026 to present |
 | **Technology & Cybersecurity Intern** | InQuest Global · Gurugram | From Mar 2026 |
-| **Data Analyst Intern** | Unified Mentor Pvt. Ltd. | Jun 2025 to Jul 2025 |
+| **Data Analyst** | Unified Mentor Pvt. Ltd. | Jun 2025 to Jul 2025 |
 | **Event Coordinator** | Institution's Innovation Council, SMIT | Dec 2023 to Jun 2025 |
 
 <details>
