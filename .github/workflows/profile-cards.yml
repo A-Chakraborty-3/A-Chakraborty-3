@@ -31,16 +31,8 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&${{ env.CARD_THEME }}
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_rank=true&${{ env.CARD_THEME }}
           path: dist/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&${{ env.CARD_THEME }}
-          path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Pin transliteration

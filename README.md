@@ -127,7 +127,6 @@ I'm a **Software Engineer at InQuest Global** in Gurugram and a **B.Tech Compute
 <div align="center">
 
 <img height="170" src="https://raw.githubusercontent.com/A-Chakraborty-3/A-Chakraborty-3/output/stats.svg" alt="GitHub stats" />
-<img height="170" src="https://raw.githubusercontent.com/A-Chakraborty-3/A-Chakraborty-3/output/top-langs.svg" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=A-Chakraborty-3&background=0D1B2A&border=ECB05E&ring=ECB05E&fire=ECB05E&currStreakLabel=ECB05E&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=9AA5B1&hide_border=false" alt="GitHub streak" />
 
